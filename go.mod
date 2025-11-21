@@ -1,3 +1,3 @@
-module github.com/LgvGeo/mymodulename
+module github.com/LgvGeo/mymodule
 
 go 1.25.0
